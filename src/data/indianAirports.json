@@ -1,0 +1,150 @@
+[
+  { "code": "VGA", "city": "Vijayawada", "state": "Andhra Pradesh", "airport": "Vijayawada International Airport", "lat": 16.5304, "lng": 80.7968, "type": "International", "baseSamplePrice": 5200, "featured": false, "hub": false },
+  { "code": "VTZ", "city": "Visakhapatnam", "state": "Andhra Pradesh", "airport": "Visakhapatnam International Airport", "lat": 17.7212, "lng": 83.2245, "type": "International", "baseSamplePrice": 5400, "featured": true, "hub": false },
+  { "code": "TIR", "city": "Tirupati", "state": "Andhra Pradesh", "airport": "Tirupati International Airport", "lat": 13.6325, "lng": 79.5433, "type": "International", "baseSamplePrice": 5600, "featured": false, "hub": false },
+  { "code": "RJA", "city": "Rajahmundry", "state": "Andhra Pradesh", "airport": "Rajahmundry Airport", "lat": 17.1104, "lng": 81.8182, "type": "Domestic", "baseSamplePrice": 5800, "featured": false, "hub": false },
+  { "code": "CDP", "city": "Kadapa", "state": "Andhra Pradesh", "airport": "Kadapa Airport", "lat": 14.51, "lng": 78.7728, "type": "Domestic", "baseSamplePrice": 5900, "featured": false, "hub": false },
+  { "code": "KJB", "city": "Kurnool", "state": "Andhra Pradesh", "airport": "Uyyalawada Narasimha Reddy Airport", "lat": 15.7107, "lng": 78.1774, "type": "Domestic", "baseSamplePrice": 6100, "featured": false, "hub": false },
+
+  { "code": "HGI", "city": "Itanagar", "state": "Arunachal Pradesh", "airport": "Donyi Polo Airport", "lat": 26.9708, "lng": 93.7586, "type": "Domestic", "baseSamplePrice": 7400, "featured": true, "hub": false },
+  { "code": "TEI", "city": "Tezu", "state": "Arunachal Pradesh", "airport": "Tezu Airport", "lat": 27.9433, "lng": 96.1339, "type": "Domestic", "baseSamplePrice": 8200, "featured": false, "hub": false },
+  { "code": "IXT", "city": "Pasighat", "state": "Arunachal Pradesh", "airport": "Pasighat Airport", "lat": 28.0663, "lng": 95.3356, "type": "Domestic", "baseSamplePrice": 8100, "featured": false, "hub": false },
+
+  { "code": "GAU", "city": "Guwahati", "state": "Assam", "airport": "Lokpriya Gopinath Bordoloi International Airport", "lat": 26.1061, "lng": 91.5859, "type": "International", "baseSamplePrice": 5600, "featured": true, "hub": true },
+  { "code": "IXS", "city": "Silchar", "state": "Assam", "airport": "Silchar Airport", "lat": 24.9129, "lng": 92.9787, "type": "Domestic", "baseSamplePrice": 6500, "featured": false, "hub": false },
+  { "code": "DIB", "city": "Dibrugarh", "state": "Assam", "airport": "Dibrugarh Airport", "lat": 27.4839, "lng": 95.0169, "type": "Domestic", "baseSamplePrice": 6800, "featured": false, "hub": false },
+  { "code": "JRH", "city": "Jorhat", "state": "Assam", "airport": "Jorhat Airport", "lat": 26.7315, "lng": 94.1755, "type": "Domestic", "baseSamplePrice": 6900, "featured": false, "hub": false },
+  { "code": "TEZ", "city": "Tezpur", "state": "Assam", "airport": "Tezpur Airport", "lat": 26.7091, "lng": 92.7847, "type": "Domestic", "baseSamplePrice": 6700, "featured": false, "hub": false },
+  { "code": "IXI", "city": "Lilabari", "state": "Assam", "airport": "Lilabari Airport", "lat": 27.2955, "lng": 94.0977, "type": "Domestic", "baseSamplePrice": 7200, "featured": false, "hub": false },
+
+  { "code": "PAT", "city": "Patna", "state": "Bihar", "airport": "Jay Prakash Narayan Airport", "lat": 25.5913, "lng": 85.088, "type": "Domestic", "baseSamplePrice": 4200, "featured": true, "hub": false },
+  { "code": "GAY", "city": "Gaya", "state": "Bihar", "airport": "Gaya International Airport", "lat": 24.7443, "lng": 84.9512, "type": "International", "baseSamplePrice": 4600, "featured": false, "hub": false },
+  { "code": "DBR", "city": "Darbhanga", "state": "Bihar", "airport": "Darbhanga Airport", "lat": 26.1912, "lng": 85.9158, "type": "Domestic", "baseSamplePrice": 4800, "featured": false, "hub": false },
+
+  { "code": "RPR", "city": "Raipur", "state": "Chhattisgarh", "airport": "Swami Vivekananda Airport", "lat": 21.1804, "lng": 81.7388, "type": "Domestic", "baseSamplePrice": 4400, "featured": true, "hub": false },
+  { "code": "PAB", "city": "Bilaspur", "state": "Chhattisgarh", "airport": "Bilasa Devi Kevat Airport", "lat": 21.9884, "lng": 82.111, "type": "Domestic", "baseSamplePrice": 5100, "featured": false, "hub": false },
+  { "code": "JGB", "city": "Jagdalpur", "state": "Chhattisgarh", "airport": "Jagdalpur Airport", "lat": 19.0736, "lng": 82.037, "type": "Domestic", "baseSamplePrice": 5600, "featured": false, "hub": false },
+
+  { "code": "GOI", "city": "Goa (Dabolim)", "state": "Goa", "airport": "Dabolim Airport", "lat": 15.3808, "lng": 73.8314, "type": "International", "baseSamplePrice": 3950, "featured": true, "hub": false },
+  { "code": "GOX", "city": "Goa (Mopa)", "state": "Goa", "airport": "Manohar International Airport", "lat": 15.7364, "lng": 73.8686, "type": "International", "baseSamplePrice": 4100, "featured": false, "hub": false },
+
+  { "code": "AMD", "city": "Ahmedabad", "state": "Gujarat", "airport": "Sardar Vallabhbhai Patel International Airport", "lat": 23.0772, "lng": 72.6347, "type": "International", "baseSamplePrice": 3600, "featured": true, "hub": true },
+  { "code": "STV", "city": "Surat", "state": "Gujarat", "airport": "Surat International Airport", "lat": 21.1141, "lng": 72.7418, "type": "International", "baseSamplePrice": 4100, "featured": false, "hub": false },
+  { "code": "BDQ", "city": "Vadodara", "state": "Gujarat", "airport": "Vadodara Airport", "lat": 22.3362, "lng": 73.2263, "type": "Domestic", "baseSamplePrice": 3900, "featured": false, "hub": false },
+  { "code": "HSR", "city": "Rajkot", "state": "Gujarat", "airport": "Rajkot International Airport", "lat": 22.3822, "lng": 71.0319, "type": "International", "baseSamplePrice": 4400, "featured": false, "hub": false },
+  { "code": "BHJ", "city": "Bhuj", "state": "Gujarat", "airport": "Bhuj Airport", "lat": 23.2878, "lng": 69.6702, "type": "Domestic", "baseSamplePrice": 4900, "featured": false, "hub": false },
+  { "code": "BHU", "city": "Bhavnagar", "state": "Gujarat", "airport": "Bhavnagar Airport", "lat": 21.7522, "lng": 72.1852, "type": "Domestic", "baseSamplePrice": 4600, "featured": false, "hub": false },
+  { "code": "IXY", "city": "Kandla", "state": "Gujarat", "airport": "Kandla Airport", "lat": 23.1127, "lng": 70.1003, "type": "Domestic", "baseSamplePrice": 5100, "featured": false, "hub": false },
+  { "code": "JGA", "city": "Jamnagar", "state": "Gujarat", "airport": "Jamnagar Airport", "lat": 22.4655, "lng": 70.0126, "type": "Domestic", "baseSamplePrice": 4700, "featured": false, "hub": false },
+  { "code": "PBD", "city": "Porbandar", "state": "Gujarat", "airport": "Porbandar Airport", "lat": 21.6487, "lng": 69.6572, "type": "Domestic", "baseSamplePrice": 5200, "featured": false, "hub": false },
+  { "code": "IXK", "city": "Keshod", "state": "Gujarat", "airport": "Keshod Airport", "lat": 21.3171, "lng": 70.2704, "type": "Domestic", "baseSamplePrice": 5300, "featured": false, "hub": false },
+
+  { "code": "HSS", "city": "Hisar", "state": "Haryana", "airport": "Maharaja Agrasen Airport", "lat": 29.1794, "lng": 75.7553, "type": "Domestic", "baseSamplePrice": 3200, "featured": false, "hub": false },
+
+  { "code": "DHM", "city": "Dharamshala", "state": "Himachal Pradesh", "airport": "Kangra–Gaggal Airport", "lat": 32.1651, "lng": 76.2634, "type": "Domestic", "baseSamplePrice": 4300, "featured": true, "hub": false },
+  { "code": "SLV", "city": "Shimla", "state": "Himachal Pradesh", "airport": "Shimla Airport", "lat": 31.0818, "lng": 77.068, "type": "Domestic", "baseSamplePrice": 4100, "featured": false, "hub": false },
+  { "code": "KUU", "city": "Kullu-Manali", "state": "Himachal Pradesh", "airport": "Bhuntar Airport", "lat": 31.8767, "lng": 77.1544, "type": "Domestic", "baseSamplePrice": 4900, "featured": false, "hub": false },
+
+  { "code": "IXR", "city": "Ranchi", "state": "Jharkhand", "airport": "Birsa Munda Airport", "lat": 23.3143, "lng": 85.3217, "type": "Domestic", "baseSamplePrice": 4400, "featured": true, "hub": false },
+  { "code": "DGH", "city": "Deoghar", "state": "Jharkhand", "airport": "Deoghar Airport", "lat": 24.4426, "lng": 86.7161, "type": "Domestic", "baseSamplePrice": 4700, "featured": false, "hub": false },
+  { "code": "IXW", "city": "Jamshedpur", "state": "Jharkhand", "airport": "Sonari Airport", "lat": 22.8133, "lng": 86.1688, "type": "Domestic", "baseSamplePrice": 5100, "featured": false, "hub": false },
+
+  { "code": "BLR", "city": "Bengaluru", "state": "Karnataka", "airport": "Kempegowda International Airport", "lat": 13.1986, "lng": 77.7066, "type": "International", "baseSamplePrice": 4800, "featured": true, "hub": true },
+  { "code": "IXE", "city": "Mangaluru", "state": "Karnataka", "airport": "Mangaluru International Airport", "lat": 12.9613, "lng": 74.89, "type": "International", "baseSamplePrice": 5400, "featured": false, "hub": false },
+  { "code": "MYQ", "city": "Mysuru", "state": "Karnataka", "airport": "Mysuru Airport", "lat": 12.2305, "lng": 76.6556, "type": "Domestic", "baseSamplePrice": 5300, "featured": false, "hub": false },
+  { "code": "HBX", "city": "Hubballi", "state": "Karnataka", "airport": "Hubballi Airport", "lat": 15.3617, "lng": 75.0849, "type": "Domestic", "baseSamplePrice": 5100, "featured": false, "hub": false },
+  { "code": "IXG", "city": "Belagavi", "state": "Karnataka", "airport": "Belagavi Airport", "lat": 15.8593, "lng": 74.6183, "type": "Domestic", "baseSamplePrice": 4900, "featured": false, "hub": false },
+  { "code": "GBI", "city": "Kalaburagi", "state": "Karnataka", "airport": "Kalaburagi Airport", "lat": 17.309, "lng": 76.9606, "type": "Domestic", "baseSamplePrice": 5400, "featured": false, "hub": false },
+  { "code": "RQY", "city": "Shivamogga", "state": "Karnataka", "airport": "Kuvempu Airport", "lat": 13.8602, "lng": 75.591, "type": "Domestic", "baseSamplePrice": 5700, "featured": false, "hub": false },
+  { "code": "VDY", "city": "Vidyanagar", "state": "Karnataka", "airport": "Jindal Vijayanagar Airport", "lat": 15.1753, "lng": 76.6345, "type": "Domestic", "baseSamplePrice": 5600, "featured": false, "hub": false },
+
+  { "code": "COK", "city": "Kochi", "state": "Kerala", "airport": "Cochin International Airport", "lat": 10.152, "lng": 76.4019, "type": "International", "baseSamplePrice": 5400, "featured": true, "hub": false },
+  { "code": "TRV", "city": "Thiruvananthapuram", "state": "Kerala", "airport": "Thiruvananthapuram International Airport", "lat": 8.4821, "lng": 76.9201, "type": "International", "baseSamplePrice": 5900, "featured": false, "hub": false },
+  { "code": "CCJ", "city": "Kozhikode", "state": "Kerala", "airport": "Calicut International Airport", "lat": 11.1368, "lng": 75.9553, "type": "International", "baseSamplePrice": 5700, "featured": false, "hub": false },
+  { "code": "CNN", "city": "Kannur", "state": "Kerala", "airport": "Kannur International Airport", "lat": 11.9186, "lng": 75.5472, "type": "International", "baseSamplePrice": 5800, "featured": false, "hub": false },
+
+  { "code": "IDR", "city": "Indore", "state": "Madhya Pradesh", "airport": "Devi Ahilyabai Holkar International Airport", "lat": 22.7218, "lng": 75.8011, "type": "International", "baseSamplePrice": 3500, "featured": true, "hub": false },
+  { "code": "BHO", "city": "Bhopal", "state": "Madhya Pradesh", "airport": "Raja Bhoj Airport", "lat": 23.2875, "lng": 77.3374, "type": "Domestic", "baseSamplePrice": 3600, "featured": false, "hub": false },
+  { "code": "JLR", "city": "Jabalpur", "state": "Madhya Pradesh", "airport": "Jabalpur Airport", "lat": 23.1778, "lng": 80.052, "type": "Domestic", "baseSamplePrice": 4100, "featured": false, "hub": false },
+  { "code": "GWL", "city": "Gwalior", "state": "Madhya Pradesh", "airport": "Rajmata Vijaya Raje Scindia Airport", "lat": 26.2933, "lng": 78.2278, "type": "Domestic", "baseSamplePrice": 3400, "featured": false, "hub": false },
+  { "code": "HJR", "city": "Khajuraho", "state": "Madhya Pradesh", "airport": "Khajuraho Airport", "lat": 24.8172, "lng": 79.9186, "type": "Domestic", "baseSamplePrice": 4300, "featured": false, "hub": false },
+  { "code": "REW", "city": "Rewa", "state": "Madhya Pradesh", "airport": "Rewa Airport", "lat": 24.5133, "lng": 81.2011, "type": "Domestic", "baseSamplePrice": 4600, "featured": false, "hub": false },
+
+  { "code": "BOM", "city": "Mumbai", "state": "Maharashtra", "airport": "Chhatrapati Shivaji Maharaj International Airport", "lat": 19.0896, "lng": 72.8656, "type": "International", "baseSamplePrice": 4200, "featured": true, "hub": true },
+  { "code": "NMI", "city": "Navi Mumbai", "state": "Maharashtra", "airport": "Navi Mumbai International Airport", "lat": 18.9936, "lng": 73.0695, "type": "International", "baseSamplePrice": 4350, "featured": false, "hub": false },
+  { "code": "PNQ", "city": "Pune", "state": "Maharashtra", "airport": "Pune International Airport", "lat": 18.5822, "lng": 73.9197, "type": "International", "baseSamplePrice": 4400, "featured": true, "hub": false },
+  { "code": "NAG", "city": "Nagpur", "state": "Maharashtra", "airport": "Dr. Babasaheb Ambedkar International Airport", "lat": 21.0922, "lng": 79.0472, "type": "International", "baseSamplePrice": 4100, "featured": false, "hub": false },
+  { "code": "IXU", "city": "Chhatrapati Sambhajinagar", "state": "Maharashtra", "airport": "Aurangabad Airport", "lat": 19.8627, "lng": 75.3981, "type": "Domestic", "baseSamplePrice": 4600, "featured": false, "hub": false },
+  { "code": "ISK", "city": "Nashik", "state": "Maharashtra", "airport": "Nashik Airport", "lat": 20.1194, "lng": 73.9136, "type": "Domestic", "baseSamplePrice": 4500, "featured": false, "hub": false },
+  { "code": "KLH", "city": "Kolhapur", "state": "Maharashtra", "airport": "Kolhapur Airport", "lat": 16.6647, "lng": 74.2894, "type": "Domestic", "baseSamplePrice": 5100, "featured": false, "hub": false },
+  { "code": "SAG", "city": "Shirdi", "state": "Maharashtra", "airport": "Shirdi International Airport", "lat": 19.6886, "lng": 74.3789, "type": "International", "baseSamplePrice": 4300, "featured": false, "hub": false },
+  { "code": "SDW", "city": "Sindhudurg", "state": "Maharashtra", "airport": "Sindhudurg Airport (Chipi)", "lat": 16.0005, "lng": 73.5276, "type": "Domestic", "baseSamplePrice": 5200, "featured": false, "hub": false },
+  { "code": "JLG", "city": "Jalgaon", "state": "Maharashtra", "airport": "Jalgaon Airport", "lat": 20.9628, "lng": 75.6275, "type": "Domestic", "baseSamplePrice": 4900, "featured": false, "hub": false },
+  { "code": "GDB", "city": "Gondia", "state": "Maharashtra", "airport": "Birsi Airport", "lat": 21.5295, "lng": 80.2892, "type": "Domestic", "baseSamplePrice": 5300, "featured": false, "hub": false },
+  { "code": "NDC", "city": "Nanded", "state": "Maharashtra", "airport": "Shri Guru Gobind Singh Ji Airport", "lat": 19.1833, "lng": 77.3197, "type": "Domestic", "baseSamplePrice": 5100, "featured": false, "hub": false },
+
+  { "code": "IMF", "city": "Imphal", "state": "Manipur", "airport": "Bir Tikendrajit International Airport", "lat": 24.76, "lng": 93.8967, "type": "International", "baseSamplePrice": 6900, "featured": true, "hub": false },
+  { "code": "SHL", "city": "Shillong", "state": "Meghalaya", "airport": "Shillong (Umroi) Airport", "lat": 25.7036, "lng": 91.9787, "type": "Domestic", "baseSamplePrice": 6400, "featured": true, "hub": false },
+  { "code": "AJL", "city": "Aizawl", "state": "Mizoram", "airport": "Lengpui Airport", "lat": 23.8406, "lng": 92.6197, "type": "Domestic", "baseSamplePrice": 7100, "featured": true, "hub": false },
+  { "code": "DMU", "city": "Dimapur", "state": "Nagaland", "airport": "Dimapur Airport", "lat": 25.8839, "lng": 93.7711, "type": "Domestic", "baseSamplePrice": 6800, "featured": true, "hub": false },
+
+  { "code": "BBI", "city": "Bhubaneswar", "state": "Odisha", "airport": "Biju Patnaik International Airport", "lat": 20.2444, "lng": 85.8178, "type": "International", "baseSamplePrice": 4600, "featured": true, "hub": false },
+  { "code": "JRG", "city": "Jharsuguda", "state": "Odisha", "airport": "Veer Surendra Sai Airport", "lat": 21.9135, "lng": 84.0504, "type": "Domestic", "baseSamplePrice": 5100, "featured": false, "hub": false },
+  { "code": "PYB", "city": "Jeypore", "state": "Odisha", "airport": "Jeypore Airport", "lat": 18.88, "lng": 82.5523, "type": "Domestic", "baseSamplePrice": 5900, "featured": false, "hub": false },
+
+  { "code": "ATQ", "city": "Amritsar", "state": "Punjab", "airport": "Sri Guru Ram Dass Jee International Airport", "lat": 31.7096, "lng": 74.7973, "type": "International", "baseSamplePrice": 3200, "featured": true, "hub": false },
+  { "code": "LUH", "city": "Ludhiana", "state": "Punjab", "airport": "Sahnewal Airport", "lat": 30.8547, "lng": 75.9526, "type": "Domestic", "baseSamplePrice": 3600, "featured": false, "hub": false },
+  { "code": "BUP", "city": "Bathinda", "state": "Punjab", "airport": "Bathinda Airport", "lat": 30.27, "lng": 74.7558, "type": "Domestic", "baseSamplePrice": 3700, "featured": false, "hub": false },
+  { "code": "AIP", "city": "Adampur", "state": "Punjab", "airport": "Adampur Airport (Jalandhar)", "lat": 31.4338, "lng": 75.7588, "type": "Domestic", "baseSamplePrice": 3500, "featured": false, "hub": false },
+
+  { "code": "JAI", "city": "Jaipur", "state": "Rajasthan", "airport": "Jaipur International Airport", "lat": 26.8242, "lng": 75.8122, "type": "International", "baseSamplePrice": 2800, "featured": true, "hub": false },
+  { "code": "UDR", "city": "Udaipur", "state": "Rajasthan", "airport": "Maharana Pratap Airport", "lat": 24.6177, "lng": 73.8961, "type": "Domestic", "baseSamplePrice": 3700, "featured": false, "hub": false },
+  { "code": "JDH", "city": "Jodhpur", "state": "Rajasthan", "airport": "Jodhpur Airport", "lat": 26.2511, "lng": 73.0489, "type": "Domestic", "baseSamplePrice": 3600, "featured": false, "hub": false },
+  { "code": "JSA", "city": "Jaisalmer", "state": "Rajasthan", "airport": "Jaisalmer Airport", "lat": 26.8887, "lng": 70.865, "type": "Domestic", "baseSamplePrice": 4400, "featured": false, "hub": false },
+  { "code": "BKB", "city": "Bikaner", "state": "Rajasthan", "airport": "Bikaner Airport", "lat": 28.0706, "lng": 73.2072, "type": "Domestic", "baseSamplePrice": 3900, "featured": false, "hub": false },
+  { "code": "KQH", "city": "Kishangarh", "state": "Rajasthan", "airport": "Kishangarh Airport (Ajmer)", "lat": 26.6012, "lng": 74.8121, "type": "Domestic", "baseSamplePrice": 3500, "featured": false, "hub": false },
+
+  { "code": "PYG", "city": "Pakyong", "state": "Sikkim", "airport": "Pakyong Airport (Gangtok)", "lat": 27.2275, "lng": 88.5877, "type": "Domestic", "baseSamplePrice": 6200, "featured": true, "hub": false },
+
+  { "code": "MAA", "city": "Chennai", "state": "Tamil Nadu", "airport": "Chennai International Airport", "lat": 12.9941, "lng": 80.1709, "type": "International", "baseSamplePrice": 4950, "featured": true, "hub": true },
+  { "code": "CJB", "city": "Coimbatore", "state": "Tamil Nadu", "airport": "Coimbatore International Airport", "lat": 11.029, "lng": 77.0434, "type": "International", "baseSamplePrice": 5400, "featured": false, "hub": false },
+  { "code": "IXM", "city": "Madurai", "state": "Tamil Nadu", "airport": "Madurai Airport", "lat": 9.8345, "lng": 78.0934, "type": "Domestic", "baseSamplePrice": 5700, "featured": false, "hub": false },
+  { "code": "TRZ", "city": "Tiruchirappalli", "state": "Tamil Nadu", "airport": "Tiruchirappalli International Airport", "lat": 10.7654, "lng": 78.7097, "type": "International", "baseSamplePrice": 5600, "featured": false, "hub": false },
+  { "code": "TCR", "city": "Thoothukudi", "state": "Tamil Nadu", "airport": "Tuticorin Airport", "lat": 8.7242, "lng": 78.0258, "type": "Domestic", "baseSamplePrice": 6100, "featured": false, "hub": false },
+  { "code": "SXV", "city": "Salem", "state": "Tamil Nadu", "airport": "Salem Airport", "lat": 11.7833, "lng": 78.0656, "type": "Domestic", "baseSamplePrice": 5800, "featured": false, "hub": false },
+
+  { "code": "HYD", "city": "Hyderabad", "state": "Telangana", "airport": "Rajiv Gandhi International Airport", "lat": 17.2403, "lng": 78.4294, "type": "International", "baseSamplePrice": 4200, "featured": true, "hub": true },
+
+  { "code": "IXA", "city": "Agartala", "state": "Tripura", "airport": "Maharaja Bir Bikram Airport", "lat": 23.887, "lng": 91.2404, "type": "Domestic", "baseSamplePrice": 6400, "featured": true, "hub": false },
+
+  { "code": "LKO", "city": "Lucknow", "state": "Uttar Pradesh", "airport": "Chaudhary Charan Singh International Airport", "lat": 26.7606, "lng": 80.8893, "type": "International", "baseSamplePrice": 3200, "featured": true, "hub": false },
+  { "code": "VNS", "city": "Varanasi", "state": "Uttar Pradesh", "airport": "Lal Bahadur Shastri International Airport", "lat": 25.4524, "lng": 82.8593, "type": "International", "baseSamplePrice": 3600, "featured": true, "hub": false },
+  { "code": "AYJ", "city": "Ayodhya", "state": "Uttar Pradesh", "airport": "Maharshi Valmiki International Airport", "lat": 26.7478, "lng": 82.1494, "type": "International", "baseSamplePrice": 3500, "featured": false, "hub": false },
+  { "code": "DXN", "city": "Ghaziabad (Hindon)", "state": "Uttar Pradesh", "airport": "Hindon Airport", "lat": 28.7077, "lng": 77.3596, "type": "Domestic", "baseSamplePrice": 2700, "featured": false, "hub": false },
+  { "code": "JWR", "city": "Noida (Jewar)", "state": "Uttar Pradesh", "airport": "Noida International Airport", "lat": 28.1746, "lng": 77.6033, "type": "International", "baseSamplePrice": 2950, "featured": false, "hub": false },
+  { "code": "KNU", "city": "Kanpur", "state": "Uttar Pradesh", "airport": "Kanpur Airport", "lat": 26.4041, "lng": 80.4101, "type": "Domestic", "baseSamplePrice": 3400, "featured": false, "hub": false },
+  { "code": "AGR", "city": "Agra", "state": "Uttar Pradesh", "airport": "Agra Airport", "lat": 27.1558, "lng": 77.9609, "type": "Domestic", "baseSamplePrice": 3100, "featured": false, "hub": false },
+  { "code": "IXD", "city": "Prayagraj", "state": "Uttar Pradesh", "airport": "Prayagraj Airport", "lat": 25.4401, "lng": 81.7339, "type": "Domestic", "baseSamplePrice": 3700, "featured": false, "hub": false },
+  { "code": "GOP", "city": "Gorakhpur", "state": "Uttar Pradesh", "airport": "Gorakhpur Airport", "lat": 26.7397, "lng": 83.4497, "type": "Domestic", "baseSamplePrice": 3900, "featured": false, "hub": false },
+  { "code": "BEK", "city": "Bareilly", "state": "Uttar Pradesh", "airport": "Bareilly Airport", "lat": 28.4222, "lng": 79.4508, "type": "Domestic", "baseSamplePrice": 3300, "featured": false, "hub": false },
+  { "code": "KBK", "city": "Kushinagar", "state": "Uttar Pradesh", "airport": "Kushinagar International Airport", "lat": 26.7745, "lng": 83.9035, "type": "International", "baseSamplePrice": 4100, "featured": false, "hub": false },
+
+  { "code": "DED", "city": "Dehradun", "state": "Uttarakhand", "airport": "Jolly Grant Airport", "lat": 30.1897, "lng": 78.1803, "type": "Domestic", "baseSamplePrice": 3200, "featured": true, "hub": false },
+  { "code": "PGH", "city": "Pantnagar", "state": "Uttarakhand", "airport": "Pantnagar Airport", "lat": 29.0334, "lng": 79.4737, "type": "Domestic", "baseSamplePrice": 3400, "featured": false, "hub": false },
+
+  { "code": "CCU", "city": "Kolkata", "state": "West Bengal", "airport": "Netaji Subhas Chandra Bose International Airport", "lat": 22.6547, "lng": 88.4467, "type": "International", "baseSamplePrice": 4800, "featured": true, "hub": true },
+  { "code": "IXB", "city": "Bagdogra", "state": "West Bengal", "airport": "Bagdogra International Airport", "lat": 26.6812, "lng": 88.3286, "type": "International", "baseSamplePrice": 5100, "featured": false, "hub": false },
+  { "code": "RDP", "city": "Durgapur", "state": "West Bengal", "airport": "Kazi Nazrul Islam Airport", "lat": 23.6242, "lng": 87.2422, "type": "Domestic", "baseSamplePrice": 4900, "featured": false, "hub": false },
+  { "code": "COH", "city": "Cooch Behar", "state": "West Bengal", "airport": "Cooch Behar Airport", "lat": 26.3306, "lng": 89.4671, "type": "Domestic", "baseSamplePrice": 5600, "featured": false, "hub": false },
+
+  { "code": "IXZ", "city": "Port Blair", "state": "Andaman and Nicobar Islands", "airport": "Veer Savarkar International Airport", "lat": 11.6412, "lng": 92.7297, "type": "International", "baseSamplePrice": 7800, "featured": true, "hub": false },
+  { "code": "IXC", "city": "Chandigarh", "state": "Chandigarh", "airport": "Shaheed Bhagat Singh International Airport", "lat": 30.6735, "lng": 76.7885, "type": "International", "baseSamplePrice": 2900, "featured": true, "hub": false },
+  { "code": "DIU", "city": "Diu", "state": "Dadra and Nagar Haveli and Daman and Diu", "airport": "Diu Airport", "lat": 20.7131, "lng": 70.9211, "type": "Domestic", "baseSamplePrice": 5100, "featured": false, "hub": false },
+  { "code": "DEL", "city": "Delhi", "state": "Delhi", "airport": "Indira Gandhi International Airport", "lat": 28.5562, "lng": 77.1, "type": "International", "baseSamplePrice": 4200, "featured": true, "hub": true },
+  { "code": "SXR", "city": "Srinagar", "state": "Jammu and Kashmir", "airport": "Sheikh ul-Alam International Airport", "lat": 33.9871, "lng": 74.7743, "type": "International", "baseSamplePrice": 4900, "featured": true, "hub": false },
+  { "code": "IXJ", "city": "Jammu", "state": "Jammu and Kashmir", "airport": "Jammu Airport", "lat": 32.6891, "lng": 74.8374, "type": "Domestic", "baseSamplePrice": 4300, "featured": false, "hub": false },
+  { "code": "IXL", "city": "Leh", "state": "Ladakh", "airport": "Kushok Bakula Rimpochee Airport", "lat": 34.1359, "lng": 77.5465, "type": "Domestic", "baseSamplePrice": 5600, "featured": true, "hub": false },
+  { "code": "AGX", "city": "Agatti", "state": "Lakshadweep", "airport": "Agatti Island Airport", "lat": 10.8236, "lng": 72.176, "type": "Domestic", "baseSamplePrice": 8400, "featured": true, "hub": false },
+  { "code": "PNY", "city": "Puducherry", "state": "Puducherry", "airport": "Puducherry Airport", "lat": 11.9693, "lng": 79.811, "type": "Domestic", "baseSamplePrice": 5600, "featured": false, "hub": false }
+]
+
